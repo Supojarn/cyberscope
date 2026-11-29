@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-28T04:37:33.989Z",
+  "generatedAt": "2026-11-29T03:35:38.670Z",
   "items": [
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "publishedAt": "2026-11-28T17:45:59.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "publishedAt": "2026-11-28T15:32:49.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ระดับระดับวิกฤตสูงสุด ใน Drupal Core ที่ถูกใช้โจมตีจริงแล้ว ต้องอัปเดตแพตช์โดยทันที",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับระดับวิกฤตสูงสุด ใน Drupal Core ที่ถูกใช้โจมตีจริงแล้ว ต้องอัปเดตแพตช์โดยทันที first appeared on Thailand Computer Emergency…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/11/28/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-11/",
+      "publishedAt": "2026-11-28T07:30:00.000Z",
+      "category": "thailand"
+    },
     {
       "title": "New Boston Scientific data breach exposes personal, medical info",
       "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
@@ -162,22 +186,6 @@
       "category": "thailand"
     },
     {
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "publishedAt": "2026-11-26T17:15:27.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "publishedAt": "2026-11-26T15:23:28.000Z",
-      "category": "kill-chain"
-    },
-    {
       "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
       "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity…",
       "source": "The Hacker News",
@@ -242,22 +250,6 @@
       "category": "kill-chain"
     },
     {
-      "title": "Palo Alto Networks แก้ช่องโหว่ Fragnesia ใน PAN-OS หลังพบถูกใช้โจมตีเพื่อยกระดับสิทธิ์เป็น Root",
-      "summary": "654/69 (IT) ประจำวันพฤหัสบดีที่ 26 พฤศจิกายน 2569 Palo […] The post Palo Alto Networks แก้ช่องโหว่ Fragnesia ใน PAN-OS หลังพบถูกใช้โจมตีเพื่อยกระดับสิทธิ์เป็น Root first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/11/26/palo-alto-networks-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-fragnesia-%e0%b9%83%e0%b8%99-pan-os-%e0%b8%ab%e0%b8%a5%e0%b8%b1%e0%b8%87%e0%b8%9e/",
-      "publishedAt": "2026-11-26T07:02:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "ภัยคุกคามทางไซเบอร์ในอุตสาหกรรมการเดินเรือเพิ่มสูงขึ้น คาดเรือพาณิชย์ตกเป็นเป้าหมายถึง 50 ลำ",
-      "summary": "653/69 (IT) ประจำวันพฤหัสบดีที่ 26 พฤศจิกายน 2569 ทางกา […] The post ภัยคุกคามทางไซเบอร์ในอุตสาหกรรมการเดินเรือเพิ่มสูงขึ้น คาดเรือพาณิชย์ตกเป็นเป้าหมายถึง 50 ลำ first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/11/26/%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%84%e0%b8%b8%e0%b8%81%e0%b8%84%e0%b8%b2%e0%b8%a1%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%8b%e0%b9%80%e0%b8%9a%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%83%e0%b8%99%e0%b8%ad/",
-      "publishedAt": "2026-11-26T07:01:00.000Z",
-      "category": "thailand"
-    },
-    {
       "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that…",
       "source": "The Hacker News",
@@ -288,6 +280,14 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
       "publishedAt": "2026-11-25T15:00:00.000Z",
       "category": "ai-security"
+    },
+    {
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "publishedAt": "2026-11-25T14:06:06.000Z",
+      "category": "pqc"
     },
     {
       "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
