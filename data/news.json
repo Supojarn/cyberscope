@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-11-29T03:35:38.670Z",
+  "generatedAt": "2026-11-30T04:02:51.005Z",
   "items": [
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "publishedAt": "2026-11-29T15:16:42.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "publishedAt": "2026-11-29T14:20:29.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข first appeared on Thailand Computer…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-zero-day-%e0%b9%83-2/",
+      "publishedAt": "2026-11-29T13:40:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ใน Mitel MiCollab, Juniper, Vates และ Danfoss กำลังถูกโจมตี เสี่ยงถูกเข้าถึงและรันคำสั่งโดยไม่ได้รับอนุญาต",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Mitel MiCollab, Juniper, Vates และ Danfoss กำลังถูกโจมตี เสี่ยงถูกเข้าถึงและรันคำสั่งโดยไม่ได้รับอนุญาต first appeared on…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-mitel-micollab-juniper-v/",
+      "publishedAt": "2026-11-29T13:22:34.000Z",
+      "category": "thailand"
+    },
     {
       "title": "College Board confirms data breach after unauthorized password changes",
       "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial…",
@@ -178,14 +210,6 @@
       "category": "kill-chain"
     },
     {
-      "title": "แจ้งเตือนช่องโหว่ SQL Injection ใน WHMCS อาจทำให้ผู้โจมตีเข้าถึงข้อมูลลูกค้าและแฮชรหัสผ่านผู้ดูแลระบบโดยไม่ต้องยืนยันตัวตน…",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ SQL Injection ใน WHMCS อาจทำให้ผู้โจมตีเข้าถึงข้อมูลลูกค้าและแฮชรหัสผ่านผู้ดูแลระบบโดยไม่ต้องยืนยันตัวตน…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/11/27/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-sql-injection-%e0%b9%83%e0%b8%99-whmcs/",
-      "publishedAt": "2026-11-27T04:30:00.000Z",
-      "category": "thailand"
-    },
-    {
       "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
       "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity…",
       "source": "The Hacker News",
@@ -295,30 +319,6 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
       "publishedAt": "2026-11-25T12:48:54.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-      "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-      "publishedAt": "2026-11-25T12:30:08.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-      "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-      "publishedAt": "2026-11-25T11:51:48.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "publishedAt": "2026-11-25T11:23:26.000Z",
       "category": "kill-chain"
     }
   ]
