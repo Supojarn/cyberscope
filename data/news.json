@@ -1,21 +1,293 @@
 {
-  "generatedAt": "2026-12-01T11:37:53.479Z",
+  "generatedAt": "2026-12-02T18:04:15.900Z",
   "items": [
     {
-      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-      "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-      "publishedAt": "2026-12-01T11:22:16.000Z",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "publishedAt": "2026-12-02T17:18:56.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than…",
+      "source": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "publishedAt": "2026-12-02T15:17:48.000Z",
       "category": "kill-chain"
     },
     {
-      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-      "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-      "publishedAt": "2026-12-01T10:59:57.000Z",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "publishedAt": "2026-12-02T14:57:04.000Z",
       "category": "kill-chain"
+    },
+    {
+      "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+      "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+      "publishedAt": "2026-12-02T14:46:10.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+      "summary": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+      "publishedAt": "2026-12-02T14:40:38.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+      "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+      "publishedAt": "2026-12-02T14:24:38.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "publishedAt": "2026-12-02T13:30:23.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "publishedAt": "2026-12-02T13:11:38.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "publishedAt": "2026-12-02T13:05:42.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+      "summary": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+      "publishedAt": "2026-12-02T11:50:57.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "publishedAt": "2026-12-02T11:33:56.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "publishedAt": "2026-12-02T11:31:04.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "publishedAt": "2026-12-02T10:47:13.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "publishedAt": "2026-12-02T09:26:17.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "publishedAt": "2026-12-02T08:15:56.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! พบแคมเปญ TrojanPony แฝงมัลแวร์ในส่วนเสริม AI ปลอม เสี่ยงถูกขโมยรหัสผ่านและข้อมูลสำคัญ",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบแคมเปญ TrojanPony แฝงมัลแวร์ในส่วนเสริม AI ปลอม เสี่ยงถูกขโมยรหัสผ่านและข้อมูลสำคัญ first appeared on Thailand Computer Emergency…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/02/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-trojanpony-%e0%b9%81%e0%b8%9d%e0%b8%87/",
+      "publishedAt": "2026-12-02T07:40:45.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "พบการโจมตีผ่านช่องโหว่ WP Rocket เสี่ยงถูกเข้าควบคุมเว็บไซต์ WordPress",
+      "summary": "666/69 (IT) ประจำวันพุธที่ 2 ธันวาคม 2569 นักวิจัยด้านค […] The post พบการโจมตีผ่านช่องโหว่ WP Rocket เสี่ยงถูกเข้าควบคุมเว็บไซต์ WordPress first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/02/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88%e0%b8%b2%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-w/",
+      "publishedAt": "2026-12-02T07:22:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "เตือนภัยแอปพลิเคชัน 2FA และเครื่องมือ AI ปลอมบน Microsoft Store แอบฝัง Backdoor",
+      "summary": "664/69 (IT) ประจำวันพุธที่ 2 ธันวาคม 2569 ทีมวิจัย Unit […] The post เตือนภัยแอปพลิเคชัน 2FA และเครื่องมือ AI ปลอมบน Microsoft Store แอบฝัง Backdoor first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/02/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b9%81%e0%b8%ad%e0%b8%9b%e0%b8%9e%e0%b8%a5%e0%b8%b4%e0%b9%80%e0%b8%84%e0%b8%8a%e0%b8%b1%e0%b8%99-2fa-%e0%b9%81%e0%b8%a5/",
+      "publishedAt": "2026-12-02T07:20:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "publishedAt": "2026-12-02T06:22:12.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "แจ้งเตือน! พบแคมเปญ React2Keys ใช้ช่องโหว่ React2Shell โจมตีเซิร์ฟเวอร์ ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ ส่งผลกระทบต่อระบบที่ใช้ React Server…",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบแคมเปญ React2Keys ใช้ช่องโหว่ React2Shell โจมตีเซิร์ฟเวอร์ ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ ส่งผลกระทบต่อระบบที่ใช้ React…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/02/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-react2keys-%e0%b9%83%e0%b8%8a%e0%b9%89/",
+      "publishedAt": "2026-12-02T03:04:20.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "publishedAt": "2026-12-01T21:59:05.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Canada Spots AI Threats to Government Networks",
+      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "publishedAt": "2026-12-01T21:33:10.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "publishedAt": "2026-12-01T20:35:25.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "publishedAt": "2026-12-01T19:59:41.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "publishedAt": "2026-12-01T18:07:57.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "publishedAt": "2026-12-01T17:50:15.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "publishedAt": "2026-12-01T16:50:26.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "publishedAt": "2026-12-01T16:10:33.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "publishedAt": "2026-12-01T15:42:30.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "publishedAt": "2026-12-01T15:40:23.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "publishedAt": "2026-12-01T15:01:11.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "publishedAt": "2026-12-01T14:18:36.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ NFS2ROOT บนเซิร์ฟเวอร์ NFS ของ Linux Kernel ที่เปิดโอกาสให้ผู้โจมตีเข้าถึงสิทธิ์ Root ได้",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ NFS2ROOT บนเซิร์ฟเวอร์ NFS ของ Linux Kernel ที่เปิดโอกาสให้ผู้โจมตีเข้าถึงสิทธิ์ Root ได้ first appeared on Thailand Computer…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/01/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-nfs2root-%e0%b8%9a%e0%b8%99%e0%b9%80/",
+      "publishedAt": "2026-12-01T13:20:13.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "publishedAt": "2026-12-01T13:08:08.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords,…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "publishedAt": "2026-12-01T12:36:27.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Erlang/OTP กระทบระบบที่เชื่อมต่อผ่าน TLS 1.2 และ DTLS 1.2 ควรเร่งอัปเดตแพตช์ทันที",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Erlang/OTP กระทบระบบที่เชื่อมต่อผ่าน TLS 1.2 และ DTLS 1.2 ควรเร่งอัปเดตแพตช์ทันที first appeared on Thailand…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/01/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-12/",
+      "publishedAt": "2026-12-01T10:30:00.000Z",
+      "category": "thailand"
     },
     {
       "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
@@ -42,284 +314,12 @@
       "category": "thailand"
     },
     {
-      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-      "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-      "publishedAt": "2026-12-01T06:56:20.000Z",
-      "category": "ai-security"
-    },
-    {
       "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
       "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled…",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
       "publishedAt": "2026-12-01T06:26:48.000Z",
       "category": "kill-chain"
-    },
-    {
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "publishedAt": "2026-12-01T06:20:22.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-      "publishedAt": "2026-12-01T05:27:31.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-      "publishedAt": "2026-12-01T05:10:24.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-      "publishedAt": "2026-12-01T02:29:47.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-      "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-      "publishedAt": "2026-11-30T23:02:20.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-      "publishedAt": "2026-11-30T22:09:52.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "publishedAt": "2026-11-30T21:26:26.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "publishedAt": "2026-11-30T20:18:59.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-      "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-      "publishedAt": "2026-11-30T19:36:32.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-      "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
-      "publishedAt": "2026-11-30T19:15:23.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-      "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-      "publishedAt": "2026-11-30T18:38:45.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-      "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-      "publishedAt": "2026-11-30T18:27:07.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "publishedAt": "2026-11-30T17:53:41.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "publishedAt": "2026-11-30T16:38:52.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "publishedAt": "2026-11-30T16:20:14.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "publishedAt": "2026-11-30T16:02:56.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
-      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-      "publishedAt": "2026-11-30T15:48:50.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "publishedAt": "2026-11-30T15:16:38.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "publishedAt": "2026-11-30T15:01:11.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "publishedAt": "2026-11-30T12:39:54.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "publishedAt": "2026-11-30T12:23:02.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "publishedAt": "2026-11-30T12:04:14.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-      "publishedAt": "2026-11-30T12:00:00.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "publishedAt": "2026-11-30T10:10:14.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "publishedAt": "2026-11-30T10:02:45.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "publishedAt": "2026-11-30T08:53:56.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "publishedAt": "2026-11-30T08:51:11.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น",
-      "summary": "659/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569 บริษัทด […] The post Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/11/30/ransomware-%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad-booba-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9c%e0%b8%a5%e0%b8%b4%e0%b8%95%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%9b/",
-      "publishedAt": "2026-11-30T08:31:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง",
-      "summary": "658/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569 พบการโจ […] The post พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง first appeared on Thailand Computer Emergency…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/11/30/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%81%e0%b8%9a%e0%b8%9a-supply-chain-%e0%b8%9a%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b9%81%e0%b8%81/",
-      "publishedAt": "2026-11-30T08:30:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "publishedAt": "2026-11-30T05:46:07.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "publishedAt": "2026-11-29T15:16:42.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "publishedAt": "2026-11-29T14:20:29.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข first appeared on Thailand Computer…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-zero-day-%e0%b9%83-2/",
-      "publishedAt": "2026-11-29T13:40:00.000Z",
-      "category": "thailand"
     }
   ]
 }
