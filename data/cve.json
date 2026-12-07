@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:45:11.660Z",
+  "generatedAt": "2026-12-07T04:06:41.392Z",
   "items": [
     {
       "id": "CVE-2026-139934",
@@ -270,6 +270,17 @@
       "vendorProduct": null
     },
     {
+      "id": "CVE-2026-133347",
+      "description": "Joomla! Core - [20261201] - Core - PHP object injection through file cache guard handling in Joomla 1.5.0-5.4.11, 6.0.0-6.2.1 - The file cache storage removed every occurrence of its protection header from cached data instead of only the leading one, leading…",
+      "score": 9.4,
+      "severity": "critical",
+      "published": "2026-12-01T17:17:26.997Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133347",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
       "id": "CVE-2026-141091",
       "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in GiveWP Seamless Donations allows Blind SQL Injection. This issue affects Seamless Donations: from n/a through 5.3.",
       "score": 9.3,
@@ -314,6 +325,17 @@
       "vendorProduct": null
     },
     {
+      "id": "CVE-2026-140348",
+      "description": "PraisonAI before 0.3.155 contains an authentication bypass vulnerability that allows unauthenticated attackers to access protected handlers by requesting unprefixed routes. AuthEnforcementMiddleware only checks paths under /api/, so attackers can call…",
+      "score": 9.1,
+      "severity": "critical",
+      "published": "2026-12-01T15:17:56.163Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140348",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
       "id": "CVE-2026-129978",
       "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss public suffixes in hosts that contain uppercase letters. Net::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List. suffix_exists is an exact hash lookup, and neither the…",
       "score": 9.1,
@@ -325,134 +347,112 @@
       "vendorProduct": null
     },
     {
-      "id": "CVE-2026-90958",
-      "description": "A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an…",
-      "score": 9.1,
-      "severity": "critical",
-      "published": "2026-11-30T23:17:27.523Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-140097",
-      "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the…",
-      "score": 9.1,
-      "severity": "critical",
-      "published": "2026-11-30T23:17:24.230Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-136339",
-      "description": "Joomla Extension - joomdonation.com - Download password and licence checks bypassed in alternative download tasks in EDocman < 4.3 - Download password, licence acceptance and downloader information checks were only enforced in the regular download task,…",
-      "score": 8.7,
-      "severity": "high",
-      "published": "2026-12-01T13:17:12.130Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136339",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-136336",
-      "description": "Joomla Extension - joomdonation.com - Unauthenticated SQL injection in user documents sorting in EDocman < 4.3 - The sorting parameter of the user documents view was used in the ORDER BY clause of an SQL query without an allowlist, allowing unauthenticated…",
-      "score": 8.7,
-      "severity": "high",
-      "published": "2026-12-01T13:17:11.867Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136336",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-133350",
-      "description": "Joomla Extension - joomdonation.com - Unauthenticated stored XSS in document details in EDocman < 4.3 - Document titles and original file names were output without escaping, allowing unauthenticated users to inject scripts into frontend and backend views.",
-      "score": 8.7,
-      "severity": "high",
-      "published": "2026-12-01T13:17:11.180Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133350",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-88913",
-      "description": "A maliciously crafted F3D file, when opened in the Autodesk Fusion desktop application and processed during B-rep geometry restoration, can trigger a Heap-Based Overflow vulnerability. A malicious actor may leverage this vulnerability to execute arbitrary…",
+      "id": "CVE-2026-15268",
+      "description": "A flaw was found in libvirt. An unprivileged local user with access to a read-only socket can execute arbitrary commands by submitting a crafted nested Uniform Resource Identifier (URI). Because the privileged daemon executes external helper binaries during…",
       "score": 7.8,
       "severity": "high",
-      "published": "2026-12-01T14:18:23.260Z",
+      "published": "2026-12-01T17:17:39.283Z",
       "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88913",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15268",
       "kev": false,
       "vendorProduct": null
     },
     {
-      "id": "CVE-2026-88911",
-      "description": "A maliciously crafted F3D file containing a malformed Softimage PIC decal texture, when opened in the Autodesk Fusion desktop application, can trigger a Heap-Based Overflow vulnerability. A malicious actor may leverage this vulnerability to execute arbitrary…",
-      "score": 7.8,
+      "id": "CVE-2026-123780",
+      "description": "Issue summary: A peer that can make an OpenSSL TLS or DTLS server process repeated ClientHellos on the same connection, causes the server to append every message to a per-connection buffer without any limit. This happens even if the server does not use ECH…",
+      "score": 7.5,
       "severity": "high",
-      "published": "2026-12-01T14:18:23.107Z",
+      "published": "2026-12-01T17:17:22.563Z",
       "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88911",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123780",
       "kev": false,
       "vendorProduct": null
     },
     {
-      "id": "CVE-2026-100961",
-      "description": "NVIDIA NVTabular contains a vulnerability where a remote attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, escalation of privileges and denial of service.",
-      "score": 7.8,
-      "severity": "high",
-      "published": "2026-12-01T14:18:04.360Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100961",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-108045",
-      "description": "An authenticated local attacker with low privileges can use the routing service of the legacy VPN client, which runs with elevated privileges and performs no authorization or route validation, to modify the Windows routing table. This allows redirection of…",
-      "score": 7.8,
-      "severity": "high",
-      "published": "2026-12-01T13:17:10.757Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108045",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-140587",
-      "description": "A vulnerability was detected in SourceCodester Drug Recommendation System 1.0. The impacted element is an unknown function of the file Admin/add_user.php of the component User Management. Performing a manipulation of the argument txtpassword results in sql…",
-      "score": 7.3,
-      "severity": "high",
-      "published": "2026-12-01T14:18:22.070Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140587",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-140585",
-      "description": "A weakness has been identified in Anurag-cod4fun Voting-System up to 40d49f5728c5936dd5bef9c91ba76a0c67b395f6. Impacted is an unknown function of the file Dashboard/candidates.php of the component Dashboard. This manipulation of the argument img causes…",
-      "score": 7.3,
-      "severity": "high",
-      "published": "2026-12-01T13:17:15.203Z",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140585",
-      "kev": false,
-      "vendorProduct": null
-    },
-    {
-      "id": "CVE-2026-135490",
-      "description": "XenForo before 2.3.14 contains a stored SQL injection vulnerability in the trending-content weights option that allows administrators with only the option permission to execute arbitrary SQL. The weights are stored as strings, bounded only by a browser-side…",
+      "id": "CVE-2026-140233",
+      "description": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, an application that repacks attacker-controlled tar input through the documented archive-file input feature route and relies on an entry filter or inspection can be bypassed…",
       "score": 7.2,
       "severity": "high",
-      "published": "2026-12-01T15:17:50.113Z",
+      "published": "2026-12-01T17:17:36.077Z",
       "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135490",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140233",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
+      "id": "CVE-2026-140232",
+      "description": "node-tar is a tar archive manipulation library for Node.js. From 7.5.17 until 8.0.0, during asynchronous extraction, string sanitization removes content after a NUL byte only within the same line. A line terminator followed by a later NUL byte can therefore…",
+      "score": 7.1,
+      "severity": "high",
+      "published": "2026-12-01T17:17:35.910Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140232",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
+      "id": "CVE-2026-140231",
+      "description": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound. A service that extracts or lists untrusted compressed…",
+      "score": 7.1,
+      "severity": "high",
+      "published": "2026-12-01T17:17:35.743Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140231",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
+      "id": "CVE-2026-140230",
+      "description": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, extraction of a crafted archive with a shallow entry path and deeply nested entry.linkpath bypasses the maxDepth guard and drives quadratic PathReservations.getDirs() allocation. A…",
+      "score": 7.1,
+      "severity": "high",
+      "published": "2026-12-01T17:17:35.583Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140230",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
+      "id": "CVE-2026-140229",
+      "description": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, when node-tar processes compressed attacker-controlled input, node zlib can materialize the inflated output before maxDecompressionRatio is evaluated. The guard therefore observes an…",
+      "score": 7.1,
+      "severity": "high",
+      "published": "2026-12-01T17:17:35.413Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140229",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
+      "id": "CVE-2026-140119",
+      "description": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, on non-Windows hosts, asynchronous Unpack extraction of an attacker-controlled archive with a deeply nested linkpath reaches the quadratic PathReservations.getDirs() path. This can…",
+      "score": 7.1,
+      "severity": "high",
+      "published": "2026-12-01T17:17:35.237Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140119",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
+      "id": "CVE-2026-140118",
+      "description": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, on POSIX hosts, asynchronous extraction of an attacker-controlled archive with a deeply nested linkpath causes PathReservations.getDirs() to materialize every ancestor prefix. The…",
+      "score": 7.1,
+      "severity": "high",
+      "published": "2026-12-01T17:17:35.063Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140118",
+      "kev": false,
+      "vendorProduct": null
+    },
+    {
+      "id": "CVE-2026-135130",
+      "description": "Insufficiently protected credentials in the apoc.ml.* procedures in Neo4j APOC Extended before 5.26.5 and 2026.01.0 before 2026.10.0 allows an authenticated user who is permitted to execute these procedures to obtain server-configured API keys and AWS…",
+      "score": 7.1,
+      "severity": "high",
+      "published": "2026-12-01T17:17:30.273Z",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135130",
       "kev": false,
       "vendorProduct": null
     }
