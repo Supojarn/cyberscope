@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-08T08:04:06.508Z",
+  "generatedAt": "2026-12-09T07:32:48.756Z",
   "items": [
+    {
+      "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+      "summary": "The finalized update to the NIST Privacy Framework will support organizations’ use of the framework alongside NIST’s Cybersecurity Framework.",
+      "source": "NIST News",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+      "publishedAt": "2026-12-08T12:00:00.000Z"
+    },
     {
       "title": "Quantum Physics Can Verify a Person’s Location, NIST Researchers Show",
       "summary": "The technique offers the potential to protect infrastructure, safeguard financial institutions and prevent phishing.",
@@ -98,13 +105,6 @@
       "source": "NIST Cybersecurity Insights",
       "url": "https://www.nist.gov/blogs/cybersecurity-insights/nist-releases-tips-tactics-building-automation-control-system",
       "publishedAt": "2026-08-19T12:00:00.000Z"
-    },
-    {
-      "title": "Stronger Cybersecurity Programs Start with People: NIST Wants Your Input on the Path Forward for Human-Centered Cybersecurity",
-      "summary": "When was the last time a cybersecurity process at work made you want to scream? Maybe it was a password requirement so complicated you had to write it down (defeating the purpose), a phishing simulation test that felt…",
-      "source": "NIST Cybersecurity Insights",
-      "url": "https://www.nist.gov/blogs/cybersecurity-insights/stronger-cybersecurity-programs-start-people-nist-wants-your-input-path",
-      "publishedAt": "2026-08-17T12:00:00.000Z"
     }
   ]
 }
