@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-09T07:32:48.756Z",
+  "generatedAt": "2026-12-10T11:10:03.722Z",
   "items": [
+    {
+      "title": "NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026",
+      "summary": "Over the past year, NIST has continued to engage with our international stakeholders to strengthen the implementation of NIST cybersecurity and privacy resources and frameworks to help them improve cybersecurity risk…",
+      "source": "NIST Cybersecurity Insights",
+      "url": "https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking",
+      "publishedAt": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+      "source": "NIST News",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "publishedAt": "2026-12-09T12:00:00.000Z"
+    },
     {
       "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
       "summary": "The finalized update to the NIST Privacy Framework will support organizations’ use of the framework alongside NIST’s Cybersecurity Framework.",
@@ -91,20 +105,6 @@
       "source": "NIST Cybersecurity Insights",
       "url": "https://www.nist.gov/blogs/cybersecurity-insights/back-future-why-agentic-ai-needs-strong-identity-foundation",
       "publishedAt": "2026-08-27T12:00:00.000Z"
-    },
-    {
-      "title": "NIST Researchers Supersize Quantum Technology to Help Detect Faint Photons",
-      "summary": "For cutting-edge technology, from quantum computing to deep-tissue imaging, detecting every single photon counts.",
-      "source": "NIST News",
-      "url": "https://www.nist.gov/news-events/news/2026/08/nist-researchers-supersize-quantum-technology-help-detect-faint-photons",
-      "publishedAt": "2026-08-24T12:00:00.000Z"
-    },
-    {
-      "title": "NIST Releases Tips & Tactics for Building Automation & Control System Cybersecurity",
-      "summary": "Recent cyberattacks highlight the growing threat to operational technology (OT) used in critical infrastructure. Whether you work for an infrastructure owner/operator or are a consumer of an infrastructure service, the…",
-      "source": "NIST Cybersecurity Insights",
-      "url": "https://www.nist.gov/blogs/cybersecurity-insights/nist-releases-tips-tactics-building-automation-control-system",
-      "publishedAt": "2026-08-19T12:00:00.000Z"
     }
   ]
 }

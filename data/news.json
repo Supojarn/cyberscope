@@ -1,6 +1,246 @@
 {
-  "generatedAt": "2026-12-09T07:32:47.363Z",
+  "generatedAt": "2026-12-10T11:10:02.307Z",
   "items": [
+    {
+      "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+      "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction:…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+      "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+      "publishedAt": "2026-12-10T10:47:11.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+      "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "publishedAt": "2026-12-10T09:44:22.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+      "publishedAt": "2026-12-10T07:40:54.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "publishedAt": "2026-12-10T07:35:31.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "publishedAt": "2026-12-10T06:41:22.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "publishedAt": "2026-12-10T06:25:53.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score:…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "publishedAt": "2026-12-10T06:20:08.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "publishedAt": "2026-12-09T23:05:10.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+      "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+      "publishedAt": "2026-12-09T22:52:05.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "publishedAt": "2026-12-09T20:57:15.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "publishedAt": "2026-12-09T20:11:08.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "publishedAt": "2026-12-09T16:58:35.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE)…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "publishedAt": "2026-12-09T15:52:58.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "publishedAt": "2026-12-09T15:41:45.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "publishedAt": "2026-12-09T14:27:04.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+      "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+      "publishedAt": "2026-12-09T14:23:45.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "publishedAt": "2026-12-09T13:59:31.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+      "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+      "publishedAt": "2026-12-09T12:41:11.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "publishedAt": "2026-12-09T12:40:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026",
+      "summary": "Over the past year, NIST has continued to engage with our international stakeholders to strengthen the implementation of NIST cybersecurity and privacy resources and frameworks to help them improve cybersecurity risk…",
+      "source": "NIST Cybersecurity Insights",
+      "url": "https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+      "summary": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+      "publishedAt": "2026-12-09T11:41:47.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "publishedAt": "2026-12-09T11:26:24.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "publishedAt": "2026-12-09T11:07:42.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "publishedAt": "2026-12-09T10:50:25.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "พบช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้โจมตีแย่งรับการเชื่อมต่อ TCP โดยไม่ต้องมีสิทธิ์ผู้ดูแลระบบ",
+      "summary": "678/69 (IT) ประจำวันพุธที่ 9 ธันวาคม 2569 ทีมพัฒนา Linu […] The post พบช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้โจมตีแย่งรับการเชื่อมต่อ TCP โดยไม่ต้องมีสิทธิ์ผู้ดูแลระบบ first appeared on Thailand Computer Emergency…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/09/%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-linux-kernel-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87/",
+      "publishedAt": "2026-12-09T09:45:47.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "CrowdStrike เผยผู้โจมตีใช้ AI Agent เจาะระบบยืนยันตัวตน Apereo CAS โดยเรียนรู้จากการโจมตีที่ผ่าน",
+      "summary": "676/69 (IT) ประจำวันพุธที่ 9 ธันวาคม 2569 CrowdStrike เ […] The post CrowdStrike เผยผู้โจมตีใช้ AI Agent เจาะระบบยืนยันตัวตน Apereo CAS โดยเรียนรู้จากการโจมตีที่ผ่าน first appeared on Thailand Computer Emergency…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/09/crowdstrike-%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%83%e0%b8%8a%e0%b9%89-ai-agent-%e0%b9%80%e0%b8%88%e0%b8%b2%e0%b8%b0%e0%b8%a3/",
+      "publishedAt": "2026-12-09T09:42:02.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "publishedAt": "2026-12-09T09:00:37.000Z",
+      "category": "kill-chain"
+    },
     {
       "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
       "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET…",
@@ -58,28 +298,12 @@
       "category": "kill-chain"
     },
     {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "publishedAt": "2026-12-08T22:56:57.000Z",
-      "category": "pqc"
-    },
-    {
       "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-      "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
       "source": "Dark Reading",
       "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
       "publishedAt": "2026-12-08T22:35:06.000Z",
       "category": "kill-chain"
-    },
-    {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "publishedAt": "2026-12-08T22:26:09.000Z",
-      "category": "ai-security"
     },
     {
       "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
@@ -95,230 +319,6 @@
       "source": "Dark Reading",
       "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
       "publishedAt": "2026-12-08T21:19:05.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "publishedAt": "2026-12-08T20:55:48.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "publishedAt": "2026-12-08T19:03:53.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-      "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-      "publishedAt": "2026-12-08T18:58:50.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "New macOS malware hides remote access behind virtual display",
-      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "publishedAt": "2026-12-08T18:55:03.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "publishedAt": "2026-12-08T16:41:24.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-      "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-      "publishedAt": "2026-12-08T16:29:40.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-      "publishedAt": "2026-12-08T15:35:21.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "publishedAt": "2026-12-08T15:01:11.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! ช่องโหว่การหลบเลี่ยงการตรวจสอบสิทธิ์ ใน Apache Submarine ผู้พัฒนาไม่ออกแพตช์แก้ไขแล้ว ควรวางแผนเปลี่ยนระบบใหม่ทดแทนทันที",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่การหลบเลี่ยงการตรวจสอบสิทธิ์ ใน Apache Submarine ผู้พัฒนาไม่ออกแพตช์แก้ไขแล้ว ควรวางแผนเปลี่ยนระบบใหม่ทดแทนทันที first appeared on…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%ab%e0%b8%a5/",
-      "publishedAt": "2026-12-08T14:35:37.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "publishedAt": "2026-12-08T13:31:48.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-      "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-      "publishedAt": "2026-12-08T13:29:32.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "publishedAt": "2026-12-08T12:50:20.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "publishedAt": "2026-12-08T11:39:46.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "publishedAt": "2026-12-08T11:35:20.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-      "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-      "publishedAt": "2026-12-08T10:40:24.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "publishedAt": "2026-12-08T09:57:06.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "publishedAt": "2026-12-08T08:38:40.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "publishedAt": "2026-12-08T07:44:42.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "publishedAt": "2026-12-08T07:36:09.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "TeamViewer แก้ไขช่องโหว่ร้ายแรง เสี่ยงถูกสั่งให้ระบบประมวลผลคำสั่งที่เป็นอันตราย",
-      "summary": "675/69 (IT) ประจำวันอังคารที่ 8 ธันวาคม 2569 TeamViewer […] The post TeamViewer แก้ไขช่องโหว่ร้ายแรง เสี่ยงถูกสั่งให้ระบบประมวลผลคำสั่งที่เป็นอันตราย first appeared on Thailand Computer Emergency Response Team…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/08/teamviewer-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87/",
-      "publishedAt": "2026-12-08T07:22:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Microsoft แจ้งเตือน พบการโจมตีช่องโหว่ Zero-Day ระดับ Critical ใน Exchange Server ที่ยังไม่มีแพตช์แก้ไข",
-      "summary": "674/69 (IT) ประจำวันอังคารที่ 8 ธันวาคม 2569 Microsoft […] The post Microsoft แจ้งเตือน พบการโจมตีช่องโหว่ Zero-Day ระดับ Critical ใน Exchange Server ที่ยังไม่มีแพตช์แก้ไข first appeared on Thailand Computer Emergency…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/08/microsoft-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88/",
-      "publishedAt": "2026-12-08T07:21:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "พบแคมเปญอีเมลฟิชชิ่งมุ่งเป้าผู้ใช้งาน 1Password ก่อนการประกาศเหตุข้อมูลรั่วไหลอย่างเป็นทางการ",
-      "summary": "673/69 (IT) ประจำวันอังคารที่ 8 ธันวาคม 2569 นักวิจัยด้ […] The post พบแคมเปญอีเมลฟิชชิ่งมุ่งเป้าผู้ใช้งาน 1Password ก่อนการประกาศเหตุข้อมูลรั่วไหลอย่างเป็นทางการ first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/08/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d%e0%b8%ad%e0%b8%b5%e0%b9%80%e0%b8%a1%e0%b8%a5%e0%b8%9f%e0%b8%b4%e0%b8%8a%e0%b8%8a%e0%b8%b4%e0%b9%88%e0%b8%87%e0%b8%a1%e0%b8%b8/",
-      "publishedAt": "2026-12-08T07:20:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน OpenAI และ Anthropic ยืนยันพบจุดอ่อนในระบบการเข้ารหัสที่ใช้งานบนอินเทอร์เน็ต แนะหน่วยงานเร่งเตรียมความพร้อมสู่ Post-Quantum Cryptography (PQC)",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน OpenAI และ Anthropic ยืนยันพบจุดอ่อนในระบบการเข้ารหัสที่ใช้งานบนอินเทอร์เน็ต แนะหน่วยงานเร่งเตรียมความพร้อมสู่ Post-Quantum Cryptography…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-openai-%e0%b9%81%e0%b8%a5%e0%b8%b0-anthropic-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b8%9e%e0%b8%9a/",
-      "publishedAt": "2026-12-08T06:20:43.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "publishedAt": "2026-12-08T06:10:57.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน Veeam และ OpenEMR เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบ",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน Veeam และ OpenEMR เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบ first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-3/",
-      "publishedAt": "2026-12-08T04:22:31.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน พบ 2 ช่องโหว่ใน PingIDM ถูกใช้โจมตีจริง เสี่ยงถูกยกระดับสิทธิ์และควบคุมระบบบริหารจัดการบัญชีผู้ใช้งาน",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบ 2 ช่องโหว่ใน PingIDM ถูกใช้โจมตีจริง เสี่ยงถูกยกระดับสิทธิ์และควบคุมระบบบริหารจัดการบัญชีผู้ใช้งาน first appeared on Thailand Computer…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a-2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-pingid/",
-      "publishedAt": "2026-12-08T02:20:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน พบช่องโหว่ใน Zimbra เสี่ยงถูกเข้าถึงอีเมลได้แม้เปลี่ยนรหัสผ่าน โดยยังไม่มีแพตช์แก้ไข",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบช่องโหว่ใน Zimbra เสี่ยงถูกเข้าถึงอีเมลได้แม้เปลี่ยนรหัสผ่าน โดยยังไม่มีแพตช์แก้ไข first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/08/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-zimbra/",
-      "publishedAt": "2026-12-08T01:40:38.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-      "publishedAt": "2026-12-07T22:53:21.000Z",
       "category": "kill-chain"
     }
   ]
