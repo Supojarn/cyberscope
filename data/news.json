@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-12T12:13:33.801Z",
+  "generatedAt": "2026-12-13T09:56:01.995Z",
   "items": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "publishedAt": "2026-12-13T06:14:43.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "publishedAt": "2026-12-12T17:50:56.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "publishedAt": "2026-12-12T15:16:54.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "publishedAt": "2026-12-12T14:10:19.000Z",
+      "category": "kill-chain"
+    },
     {
       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
       "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted…",
@@ -234,14 +266,6 @@
       "category": "kill-chain"
     },
     {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "publishedAt": "2026-12-10T22:37:40.000Z",
-      "category": "kill-chain"
-    },
-    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
       "source": "Dark Reading",
@@ -250,28 +274,12 @@
       "category": "ai-security"
     },
     {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "publishedAt": "2026-12-10T21:38:10.000Z",
-      "category": "kill-chain"
-    },
-    {
       "title": "Who Knew DNA Could Secure Data Storage?",
       "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
       "source": "Dark Reading",
       "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
       "publishedAt": "2026-12-10T20:38:29.000Z",
       "category": "ai-security"
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "publishedAt": "2026-12-10T20:18:19.000Z",
-      "category": "kill-chain"
     },
     {
       "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
@@ -311,14 +319,6 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
       "publishedAt": "2026-12-10T16:23:21.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "publishedAt": "2026-12-10T14:00:57.000Z",
       "category": "kill-chain"
     }
   ]
