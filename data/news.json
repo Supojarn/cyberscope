@@ -1,6 +1,310 @@
 {
-  "generatedAt": "2026-12-14T10:35:05.411Z",
+  "generatedAt": "2026-12-15T16:33:58.074Z",
   "items": [
+    {
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "publishedAt": "2026-12-15T16:18:25.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "publishedAt": "2026-12-15T16:00:30.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "publishedAt": "2026-12-15T15:01:11.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "publishedAt": "2026-12-15T13:24:51.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "publishedAt": "2026-12-15T12:54:33.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "publishedAt": "2026-12-15T12:40:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "publishedAt": "2026-12-15T12:35:00.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "publishedAt": "2026-12-15T12:28:46.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Webinar Today: Testing and Verifying AI Agents",
+      "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+      "publishedAt": "2026-12-15T11:37:57.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+      "publishedAt": "2026-12-15T11:29:22.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "publishedAt": "2026-12-15T09:27:30.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "publishedAt": "2026-12-15T08:55:30.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "publishedAt": "2026-12-15T08:46:42.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+      "publishedAt": "2026-12-15T07:56:38.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "พบการใช้ช่องโหว่ใน Microsoft 365 ส่งอีเมล Phishing แอบอ้างองค์กรและแบรนด์กว่า 100 แห่ง",
+      "summary": "687/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 นักวิจัยด […] The post พบการใช้ช่องโหว่ใน Microsoft 365 ส่งอีเมล Phishing แอบอ้างองค์กรและแบรนด์กว่า 100 แห่ง first appeared on Thailand Computer Emergency Response Team…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-microsoft-365-%e0%b8%aa%e0%b9%88/",
+      "publishedAt": "2026-12-15T07:42:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "ธนาคารกลางนิวซีแลนด์ปิดเว็บไซต์ชั่วคราวเพื่อป้องกันภัยคุกคามทางไซเบอร์ พร้อมแนะนำประชาชนเตรียมบัญชีธนาคารสำรอง",
+      "summary": "686/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 เมื่อวันท […] The post ธนาคารกลางนิวซีแลนด์ปิดเว็บไซต์ชั่วคราวเพื่อป้องกันภัยคุกคามทางไซเบอร์ พร้อมแนะนำประชาชนเตรียมบัญชีธนาคารสำรอง first appeared on Thailand Computer…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b8%98%e0%b8%99%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%a5%e0%b8%b2%e0%b8%87%e0%b8%99%e0%b8%b4%e0%b8%a7%e0%b8%8b%e0%b8%b5%e0%b9%81%e0%b8%a5%e0%b8%99%e0%b8%94%e0%b9%8c%e0%b8%9b%e0%b8%b4/",
+      "publishedAt": "2026-12-15T07:41:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "เตือนภัยปลั๊กอิน Popup Maker บน WordPress ถูกแฮกเกอร์แอบฝังแบ็กดอร์บนเว็บไซต์ WordPress",
+      "summary": "685/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 นักวิจัยด […] The post เตือนภัยปลั๊กอิน Popup Maker บน WordPress ถูกแฮกเกอร์แอบฝังแบ็กดอร์บนเว็บไซต์ WordPress first appeared on Thailand Computer Emergency Response Team…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%9b%e0%b8%a5%e0%b8%b1%e0%b9%8a%e0%b8%81%e0%b8%ad%e0%b8%b4%e0%b8%99-popup-maker-%e0%b8%9a%e0%b8%99-wordpress-%e0%b8%96/",
+      "publishedAt": "2026-12-15T07:40:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "publishedAt": "2026-12-15T07:29:12.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ใน Microsoft SharePoint Server เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบโดยไม่ได้รับอนุญาต",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Microsoft SharePoint Server เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบโดยไม่ได้รับอนุญาต first appeared on Thailand Computer…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-microsoft-sharepoint-serve/",
+      "publishedAt": "2026-12-15T06:27:28.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace first appeared on Thailand…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a-2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-linux/",
+      "publishedAt": "2026-12-15T02:23:03.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "publishedAt": "2026-12-14T22:32:08.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "publishedAt": "2026-12-14T21:56:54.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "publishedAt": "2026-12-14T20:59:49.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "publishedAt": "2026-12-14T20:49:59.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "publishedAt": "2026-12-14T19:32:22.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "publishedAt": "2026-12-14T16:52:05.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "publishedAt": "2026-12-14T16:36:17.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "publishedAt": "2026-12-14T15:33:19.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention,…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "publishedAt": "2026-12-14T15:01:11.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+      "publishedAt": "2026-12-14T14:27:10.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "publishedAt": "2026-12-14T14:04:56.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups…",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-apache-http-server-%e0%b9%80/",
+      "publishedAt": "2026-12-14T13:39:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "publishedAt": "2026-12-14T13:16:33.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\"…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "publishedAt": "2026-12-14T13:16:08.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "publishedAt": "2026-12-14T11:40:03.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "publishedAt": "2026-12-14T10:59:08.000Z",
+      "category": "kill-chain"
+    },
     {
       "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
       "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information…",
@@ -10,316 +314,12 @@
       "category": "kill-chain"
     },
     {
-      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
-      "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
-      "publishedAt": "2026-12-14T09:26:25.000Z",
-      "category": "pqc"
-    },
-    {
       "title": "แจ้งเตือน! Microsoft ออกแพตช์แก้ไขช่องโหว่ระดับร้ายแรงใน IIS หากไม่เร่งอัปเดต เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ได้รับอนุญ",
       "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! Microsoft ออกแพตช์แก้ไขช่องโหว่ระดับร้ายแรงใน IIS หากไม่เร่งอัปเดต เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ได้รับอนุญ first appeared on…",
       "source": "ThaiCERT/ETDA",
       "url": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-microsoft-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89/",
       "publishedAt": "2026-12-14T09:10:00.000Z",
       "category": "thailand"
-    },
-    {
-      "title": "Five European Airlines Disclose Customer Data Breaches",
-      "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
-      "publishedAt": "2026-12-14T09:02:47.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! พบมัลแวร์ TURNTAG มุ่งโจมตีระบบควบคุมอุตสาหกรรม (ICS) เสี่ยงถูกแก้ไขค่าการทำงานของ PLC โดยไม่ได้รับอนุญาต",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบมัลแวร์ TURNTAG มุ่งโจมตีระบบควบคุมอุตสาหกรรม (ICS) เสี่ยงถูกแก้ไขค่าการทำงานของ PLC โดยไม่ได้รับอนุญาต first appeared on Thailand…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-turntag-%e0%b8%a1%e0%b8%b8%e0%b9%88/",
-      "publishedAt": "2026-12-14T08:58:24.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "CISA เพิ่มช่องโหว่ Vite ในรายการ KEV หลังพบการโจมตีเพื่อเข้าควบคุมระบบ",
-      "summary": "684/69 (IT) ประจำวันจันทร์ที่ 14 ธันวาคม 2569 CISA เพิ่ […] The post CISA เพิ่มช่องโหว่ Vite ในรายการ KEV หลังพบการโจมตีเพื่อเข้าควบคุมระบบ first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/14/cisa-%e0%b9%80%e0%b8%9e%e0%b8%b4%e0%b9%88%e0%b8%a1%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b9%83%e0%b8%99%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b8%b2%e0%b8%a3/",
-      "publishedAt": "2026-12-14T08:03:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "กลุ่มแฮกเกอร์ StormBamboo ใช้เหตุการณ์อุทกภัยเนปาล-ทิเบต เป็นแคมเปญฟิชเพื่อหลอกติดตั้งมัลแวร์ Sliver",
-      "summary": "682/69 (IT) ประจำวันจันทร์ที่ 14 ธันวาคม 2569 นักวิจัยด […] The post กลุ่มแฮกเกอร์ StormBamboo ใช้เหตุการณ์อุทกภัยเนปาล-ทิเบต เป็นแคมเปญฟิชเพื่อหลอกติดตั้งมัลแวร์ Sliver first appeared on Thailand Computer Emergency…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/14/%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c-stormbamboo-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8/",
-      "publishedAt": "2026-12-14T08:01:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "publishedAt": "2026-12-14T07:57:25.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "publishedAt": "2026-12-14T07:48:35.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน พบผู้โจมตีใช้ AI “ARTEX” โจมตีช่องโหว่ NemesIIS ใน Microsoft ASP.NET มุ่งขโมย Machine Keys เพื่อกลับเข้าควบคุมระบบแม้ติดตั้งแพตช์แล้ว",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบผู้โจมตีใช้ AI “ARTEX” โจมตีช่องโหว่ NemesIIS ใน Microsoft ASP.NET มุ่งขโมย Machine Keys เพื่อกลับเข้าควบคุมระบบแม้ติดตั้งแพตช์แล้ว first…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%83%e0%b8%8a%e0%b9%89/",
-      "publishedAt": "2026-12-14T06:32:14.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน พบหลายช่องโหว่ในไลบรารี Python “orjson” ยังไม่มีแพตช์ เสี่ยงถูกสั่งประมวลผลคำสั่ง ข้ามการตรวจสอบสิทธิ์ และเปิดเผยข้อมูลสำคัญ",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบหลายช่องโหว่ในไลบรารี Python “orjson” ยังไม่มีแพตช์ เสี่ยงถูกสั่งประมวลผลคำสั่ง ข้ามการตรวจสอบสิทธิ์ และเปิดเผยข้อมูลสำคัญ first appeared…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%ab%e0%b8%a5%e0%b8%b2%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab-2/",
-      "publishedAt": "2026-12-13T12:30:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน Palo Alto Networks PAN-OS เสี่ยงทำให้ไฟร์วอลล์หยุดให้บริการและเข้าถึงระบบโดยไม่ได้รับอนุญาต",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน Palo Alto Networks PAN-OS เสี่ยงทำให้ไฟร์วอลล์หยุดให้บริการและเข้าถึงระบบโดยไม่ได้รับอนุญาต first appeared on…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-4/",
-      "publishedAt": "2026-12-13T06:30:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "publishedAt": "2026-12-13T06:14:43.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือนช่องโหว่ใน Cisco Secure Email Gateway ถูกใช้โจมตีจริงผ่านอีเมลอันตราย หน่วยงานที่ใช้งานควรเร่งอัปเดต Anti-Spam Engine ทันที",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ใน Cisco Secure Email Gateway ถูกใช้โจมตีจริงผ่านอีเมลอันตราย หน่วยงานที่ใช้งานควรเร่งอัปเดต Anti-Spam Engine ทันที first appeared on…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/13/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-cisco-secure-email-gateway/",
-      "publishedAt": "2026-12-13T06:06:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "publishedAt": "2026-12-12T17:50:56.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "publishedAt": "2026-12-12T15:16:54.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "publishedAt": "2026-12-12T14:10:19.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "publishedAt": "2026-12-12T10:53:27.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "publishedAt": "2026-12-12T10:10:06.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "publishedAt": "2026-12-12T09:44:28.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-      "publishedAt": "2026-12-11T21:13:30.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "publishedAt": "2026-12-11T20:16:48.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "publishedAt": "2026-12-11T19:28:28.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-      "publishedAt": "2026-12-11T18:26:41.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-      "publishedAt": "2026-12-11T18:24:17.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "publishedAt": "2026-12-11T18:20:25.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "publishedAt": "2026-12-11T17:48:35.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "publishedAt": "2026-12-11T17:09:20.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2)…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "publishedAt": "2026-12-11T16:41:37.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-      "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-      "publishedAt": "2026-12-11T15:25:18.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-      "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "publishedAt": "2026-12-11T13:37:18.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…",
-      "source": "Krebs on Security",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "publishedAt": "2026-12-11T13:07:34.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "publishedAt": "2026-12-11T12:40:00.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-      "publishedAt": "2026-12-11T12:15:28.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "publishedAt": "2026-12-11T12:00:03.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Avant Data Breach Impacts Close to 11 Million People",
-      "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-      "publishedAt": "2026-12-11T11:54:55.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "publishedAt": "2026-12-11T10:58:58.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-      "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-      "publishedAt": "2026-12-11T10:42:05.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "publishedAt": "2026-12-11T09:34:17.000Z",
-      "category": "ai-security"
     }
   ]
 }
