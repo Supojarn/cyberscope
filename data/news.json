@@ -1,6 +1,214 @@
 {
-  "generatedAt": "2026-12-16T10:08:01.980Z",
+  "generatedAt": "2026-12-17T03:06:47.481Z",
   "items": [
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "publishedAt": "2026-12-17T01:34:34.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "publishedAt": "2026-12-16T22:32:21.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "publishedAt": "2026-12-16T22:23:17.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "publishedAt": "2026-12-16T21:37:40.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "publishedAt": "2026-12-16T20:42:34.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "publishedAt": "2026-12-16T20:38:20.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "publishedAt": "2026-12-16T19:26:51.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "publishedAt": "2026-12-16T19:04:36.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "publishedAt": "2026-12-16T18:49:03.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "publishedAt": "2026-12-16T18:15:05.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "publishedAt": "2026-12-16T17:00:55.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "publishedAt": "2026-12-16T16:56:17.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "publishedAt": "2026-12-16T15:48:55.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "publishedAt": "2026-12-16T15:28:51.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "publishedAt": "2026-12-16T15:16:11.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "publishedAt": "2026-12-16T15:00:10.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "publishedAt": "2026-12-16T14:46:24.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย first…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-nemesiis-autohunt/",
+      "publishedAt": "2026-12-16T14:39:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "publishedAt": "2026-12-16T14:22:28.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials.…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "publishedAt": "2026-12-16T13:01:09.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "publishedAt": "2026-12-16T13:00:23.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "publishedAt": "2026-12-16T12:30:20.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "publishedAt": "2026-12-16T11:31:30.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "publishedAt": "2026-12-16T11:24:34.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "publishedAt": "2026-12-16T11:18:31.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "publishedAt": "2026-12-16T10:24:02.000Z",
+      "category": "kill-chain"
+    },
     {
       "title": "Allstate blames service disruptions on AI-driven cyberattacks",
       "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
@@ -8,6 +216,14 @@
       "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
       "publishedAt": "2026-12-16T09:34:00.000Z",
       "category": "ai-security"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ใน Ivanti Virtual Traffic Manager เสี่ยงถูกข้ามการยืนยันตัวตนและรันคำสั่งบนระบบ",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Ivanti Virtual Traffic Manager เสี่ยงถูกข้ามการยืนยันตัวตนและรันคำสั่งบนระบบ first appeared on Thailand Computer Emergency…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-ivanti-virtual-traffic-man/",
+      "publishedAt": "2026-12-16T09:32:00.000Z",
+      "category": "thailand"
     },
     {
       "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
@@ -42,6 +258,14 @@
       "category": "kill-chain"
     },
     {
+      "title": "แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root first appeared on Thailand Computer Emergency Response Team…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b8%9d%e0%b8%b1/",
+      "publishedAt": "2026-12-16T06:55:00.000Z",
+      "category": "thailand"
+    },
+    {
       "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog,…",
       "source": "The Hacker News",
@@ -74,6 +298,14 @@
       "category": "kill-chain"
     },
     {
+      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+      "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+      "publishedAt": "2026-12-15T22:23:42.000Z",
+      "category": "pqc"
+    },
+    {
       "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
       "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
       "source": "Dark Reading",
@@ -82,243 +314,11 @@
       "category": "ai-security"
     },
     {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "publishedAt": "2026-12-15T20:53:52.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "publishedAt": "2026-12-15T20:00:03.000Z",
-      "category": "ai-security"
-    },
-    {
       "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
       "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
       "source": "Dark Reading",
       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
       "publishedAt": "2026-12-15T17:46:26.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-      "publishedAt": "2026-12-15T17:26:33.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "publishedAt": "2026-12-15T16:22:43.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "publishedAt": "2026-12-15T16:18:25.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "publishedAt": "2026-12-15T16:00:30.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "publishedAt": "2026-12-15T15:01:11.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-      "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-      "publishedAt": "2026-12-15T13:24:51.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-      "publishedAt": "2026-12-15T12:54:33.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "publishedAt": "2026-12-15T12:40:00.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "publishedAt": "2026-12-15T12:35:00.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-      "publishedAt": "2026-12-15T12:28:46.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบมัลแวร์ “ShadowWraith” บน Windows มุ่งโจมตีหน่วยงานในเอเชีย เสี่ยงถูกควบคุมระบบและขโมยข้อมูลสำคัญเพื่อการจารกรรมทางไซเบอร์ first appeared…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-shadowwraith/",
-      "publishedAt": "2026-12-15T12:24:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Webinar Today: Testing and Verifying AI Agents",
-      "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-      "publishedAt": "2026-12-15T11:37:57.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "publishedAt": "2026-12-15T11:00:00.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "publishedAt": "2026-12-15T09:27:30.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "publishedAt": "2026-12-15T08:55:30.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "publishedAt": "2026-12-15T08:46:42.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "พบการใช้ช่องโหว่ใน Microsoft 365 ส่งอีเมล Phishing แอบอ้างองค์กรและแบรนด์กว่า 100 แห่ง",
-      "summary": "687/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 นักวิจัยด […] The post พบการใช้ช่องโหว่ใน Microsoft 365 ส่งอีเมล Phishing แอบอ้างองค์กรและแบรนด์กว่า 100 แห่ง first appeared on Thailand Computer Emergency Response Team…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-microsoft-365-%e0%b8%aa%e0%b9%88/",
-      "publishedAt": "2026-12-15T07:42:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "ธนาคารกลางนิวซีแลนด์ปิดเว็บไซต์ชั่วคราวเพื่อป้องกันภัยคุกคามทางไซเบอร์ พร้อมแนะนำประชาชนเตรียมบัญชีธนาคารสำรอง",
-      "summary": "686/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 เมื่อวันท […] The post ธนาคารกลางนิวซีแลนด์ปิดเว็บไซต์ชั่วคราวเพื่อป้องกันภัยคุกคามทางไซเบอร์ พร้อมแนะนำประชาชนเตรียมบัญชีธนาคารสำรอง first appeared on Thailand Computer…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b8%98%e0%b8%99%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%a5%e0%b8%b2%e0%b8%87%e0%b8%99%e0%b8%b4%e0%b8%a7%e0%b8%8b%e0%b8%b5%e0%b9%81%e0%b8%a5%e0%b8%99%e0%b8%94%e0%b9%8c%e0%b8%9b%e0%b8%b4/",
-      "publishedAt": "2026-12-15T07:41:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "เตือนภัยปลั๊กอิน Popup Maker บน WordPress ถูกแฮกเกอร์แอบฝังแบ็กดอร์บนเว็บไซต์ WordPress",
-      "summary": "685/69 (IT) ประจำวันอังคารที่ 15 ธันวาคม 2569 นักวิจัยด […] The post เตือนภัยปลั๊กอิน Popup Maker บน WordPress ถูกแฮกเกอร์แอบฝังแบ็กดอร์บนเว็บไซต์ WordPress first appeared on Thailand Computer Emergency Response Team…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%9b%e0%b8%a5%e0%b8%b1%e0%b9%8a%e0%b8%81%e0%b8%ad%e0%b8%b4%e0%b8%99-popup-maker-%e0%b8%9a%e0%b8%99-wordpress-%e0%b8%96/",
-      "publishedAt": "2026-12-15T07:40:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "publishedAt": "2026-12-15T07:29:12.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! ช่องโหว่ใน Microsoft SharePoint Server เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบโดยไม่ได้รับอนุญาต",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Microsoft SharePoint Server เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบโดยไม่ได้รับอนุญาต first appeared on Thailand Computer…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-microsoft-sharepoint-serve/",
-      "publishedAt": "2026-12-15T06:27:28.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace first appeared on Thailand…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a-2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-linux/",
-      "publishedAt": "2026-12-15T02:23:03.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "publishedAt": "2026-12-14T22:32:08.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "publishedAt": "2026-12-14T21:56:54.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "publishedAt": "2026-12-14T20:59:49.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-      "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-      "publishedAt": "2026-12-14T20:49:59.000Z",
       "category": "kill-chain"
     }
   ]
