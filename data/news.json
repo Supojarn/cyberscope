@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-20T01:44:42.042Z",
+  "generatedAt": "2026-12-21T01:55:44.725Z",
   "items": [
+    {
+      "title": "เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน first appeared on Thailand Computer Emergency…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/20/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-ping-identity-pingam-cve-2026-133146-%e0%b9%80/",
+      "publishedAt": "2026-12-20T16:33:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "publishedAt": "2026-12-20T15:26:44.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "publishedAt": "2026-12-20T11:00:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ระดับ Critical ใน Barracuda Email Security Gateway (ESG) เสี่ยงถูกเข้าควบคุมระบบด้วยสิทธิ์ Root และลบร่องรอยการโจมตี",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ระดับ Critical ใน Barracuda Email Security Gateway (ESG) เสี่ยงถูกเข้าควบคุมระบบด้วยสิทธิ์ Root และลบร่องรอยการโจมตี…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/20/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-5/",
+      "publishedAt": "2026-12-20T03:33:00.000Z",
+      "category": "thailand"
+    },
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's…",
@@ -18,12 +50,28 @@
       "category": "kill-chain"
     },
     {
+      "title": "แจ้งเตือน! ช่องโหว่ใน Keycloak เสี่ยงข้ามขั้นตอนการยืนยันตัวตนและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องทราบรหัสผ่าน",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ใน Keycloak เสี่ยงข้ามขั้นตอนการยืนยันตัวตนและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องทราบรหัสผ่าน first appeared on Thailand Computer…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-keycloak-%e0%b9%80/",
+      "publishedAt": "2026-12-19T13:18:00.000Z",
+      "category": "thailand"
+    },
+    {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on…",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
       "publishedAt": "2026-12-19T12:58:06.000Z",
       "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Node.js 26 เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องเข้าสู่ระบบ",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Node.js 26 เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer Emergency…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-18/",
+      "publishedAt": "2026-12-19T10:18:00.000Z",
+      "category": "thailand"
     },
     {
       "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -42,12 +90,36 @@
       "category": "kill-chain"
     },
     {
+      "title": "แจ้งเตือน! VMware ออกแพตช์แก้ไขช่องโหว่ เสี่ยงถูกโจมตีจากเครื่องเสมือนไปยังเครื่องแม่ข่าย และสั่งประมวลผลคำสั่งที่เป็นอันตราย",
+      "summary": "ดูก่อน ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเต […] The post แจ้งเตือน! VMware ออกแพตช์แก้ไขช่องโหว่ เสี่ยงถูกโจมตีจากเครื่องเสมือนไปยังเครื่องแม่ข่าย และสั่งประมวลผลคำสั่งที่เป็นอันตราย first appeared on…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-vmware-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84/",
+      "publishedAt": "2026-12-19T06:18:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "แจ้งเตือน! พบการโจมตีช่องโหว่ใน Acronis Backup plugin for cPanel & WHM เสี่ยงถูกยกระดับสิทธิ์และเข้าควบคุมระบบ ผู้ดูแลระบบควรเร่งอัปเดตทันที",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการโจมตีช่องโหว่ใน Acronis Backup plugin for cPanel & WHM เสี่ยงถูกยกระดับสิทธิ์และเข้าควบคุมระบบ ผู้ดูแลระบบควรเร่งอัปเดตทันที first…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-11/",
+      "publishedAt": "2026-12-19T01:18:00.000Z",
+      "category": "thailand"
+    },
+    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "publishedAt": "2026-12-18T22:41:27.000Z",
       "category": "kill-chain"
+    },
+    {
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "publishedAt": "2026-12-18T20:11:56.000Z",
+      "category": "pqc"
     },
     {
       "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -186,14 +258,6 @@
       "category": "thailand"
     },
     {
-      "title": "ตรวจพบกลุ่มกลุ่มแฮกเกอร์ Inception ใช้เครื่องมือ AI อัตโนมัติ ARTEX เพื่อเจาะระบบและขโมยข้อมูลขององค์กร",
-      "summary": "691/69 (IT) ประจำวันศุกร์ที่ 18 ธันวาคม 2569 ทีมวิจัยภั […] The post ตรวจพบกลุ่มกลุ่มแฮกเกอร์ Inception ใช้เครื่องมือ AI อัตโนมัติ ARTEX เพื่อเจาะระบบและขโมยข้อมูลขององค์กร first appeared on Thailand Computer Emergency…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/18/%e0%b8%95%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad/",
-      "publishedAt": "2026-12-18T10:25:00.000Z",
-      "category": "thailand"
-    },
-    {
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
       "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
       "source": "BleepingComputer",
@@ -255,70 +319,6 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
       "publishedAt": "2026-12-18T05:21:26.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "publishedAt": "2026-12-18T05:18:19.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! PHP ออกอัปเดตแก้ไข 15 ช่องโหว่ เสี่ยงถูกสั่งประมวลผลคำสั่ง เข้าถึงข้อมูลสำคัญ และระบบหยุดให้บริการ",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! PHP ออกอัปเดตแก้ไข 15 ช่องโหว่ เสี่ยงถูกสั่งประมวลผลคำสั่ง เข้าถึงข้อมูลสำคัญ และระบบหยุดให้บริการ first appeared on Thailand Computer…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/18/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-php-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95%e0%b9%81%e0%b8%81%e0%b9%89/",
-      "publishedAt": "2026-12-18T03:03:40.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "เตือนภัย! ช่องโหว่ระดับ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง เสี่ยงถูกเข้าควบคุมเซิร์ฟเวอร์โดยไม่ต้องเข้าสู่ระบบ",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัย! ช่องโหว่ระดับ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง เสี่ยงถูกเข้าควบคุมเซิร์ฟเวอร์โดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/18/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-critical/",
-      "publishedAt": "2026-12-18T01:30:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "publishedAt": "2026-12-17T22:35:32.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "publishedAt": "2026-12-17T21:30:07.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "publishedAt": "2026-12-17T20:19:23.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "publishedAt": "2026-12-17T19:48:21.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "publishedAt": "2026-12-17T19:24:00.000Z",
       "category": "kill-chain"
     }
   ]
