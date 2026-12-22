@@ -1,6 +1,246 @@
 {
-  "generatedAt": "2026-12-21T01:55:44.725Z",
+  "generatedAt": "2026-12-22T03:44:13.609Z",
   "items": [
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "publishedAt": "2026-12-22T02:39:40.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "publishedAt": "2026-12-22T02:28:11.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "publishedAt": "2026-12-21T23:00:16.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "publishedAt": "2026-12-21T21:48:37.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "publishedAt": "2026-12-21T19:31:58.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "publishedAt": "2026-12-21T19:02:59.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "publishedAt": "2026-12-21T18:53:31.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "publishedAt": "2026-12-21T17:56:57.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "publishedAt": "2026-12-21T16:59:49.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "publishedAt": "2026-12-21T16:01:21.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "publishedAt": "2026-12-21T15:26:55.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "publishedAt": "2026-12-21T15:01:11.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "publishedAt": "2026-12-21T13:45:35.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "publishedAt": "2026-12-21T12:56:24.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "publishedAt": "2026-12-21T12:29:54.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "publishedAt": "2026-12-21T11:38:02.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "publishedAt": "2026-12-21T11:30:25.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "publishedAt": "2026-12-21T11:30:00.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "publishedAt": "2026-12-21T11:17:50.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "publishedAt": "2026-12-21T11:14:11.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "publishedAt": "2026-12-21T10:40:10.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "publishedAt": "2026-12-21T09:50:31.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "publishedAt": "2026-12-21T08:26:35.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Google เผยผลการทดสอบช่องโหว่ Linux Kernel พบความเสี่ยงแม้ไม่ได้เปิดใช้งาน MPTCP",
+      "summary": "696/69 (IT) ประจำวันจันทร์ที่ 21 ธันวาคม 2569 นักวิจัยด […] The post Google เผยผลการทดสอบช่องโหว่ Linux Kernel พบความเสี่ยงแม้ไม่ได้เปิดใช้งาน MPTCP first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/21/google-%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b8%9c%e0%b8%a5%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%94%e0%b8%aa%e0%b8%ad%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-lin/",
+      "publishedAt": "2026-12-21T07:22:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Konami เปิดเผยเหตุข้อมูลรั่วไหล กระทบข้อมูลบัญชีลูกค้าสูงถึง 2.24 ล้านรายการ และข้อมูลการจัดส่งสินค้าอีก 6 ล้านรายการ",
+      "summary": "695/69 (IT) ประจำวันจันทร์ที่ 21 ธันวาคม 2569 เมื่อวันท […] The post Konami เปิดเผยเหตุข้อมูลรั่วไหล กระทบข้อมูลบัญชีลูกค้าสูงถึง 2.24 ล้านรายการ และข้อมูลการจัดส่งสินค้าอีก 6 ล้านรายการ first appeared on Thailand…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/21/konami-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b8%b1%e0%b9%88%e0%b8%a7/",
+      "publishedAt": "2026-12-21T07:21:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Mitel เปิดเผยช่องโหว่ MiCollab และ MiVB SVI จำนวน 8 รายการที่ถูกโจมตีจริง ขณะที่ CISA สั่งเร่งอัปเดตแพตช์ด่วน",
+      "summary": "694/69 (IT) ประจำวันจันทร์ที่ 21 ธันวาคม 2569 บริษัท Mi […] The post Mitel เปิดเผยช่องโหว่ MiCollab และ MiVB SVI จำนวน 8 รายการที่ถูกโจมตีจริง ขณะที่ CISA สั่งเร่งอัปเดตแพตช์ด่วน first appeared on Thailand Computer…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/21/mitel-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-micollab-%e0%b9%81%e0%b8%a5%e0%b8%b0-mivb-svi-%e0%b8%88/",
+      "publishedAt": "2026-12-21T07:20:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "แจ้งเตือนช่องโหว่ระดับ Critical ใน LiteLLM Proxy เสี่ยงถูกยกระดับสิทธิ์เป็นผู้ดูแลระบบและขโมย API Key ของผู้ให้บริการ AI",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ระดับ Critical ใน LiteLLM Proxy เสี่ยงถูกยกระดับสิทธิ์เป็นผู้ดูแลระบบและขโมย API Key ของผู้ให้บริการ AI first appeared on Thailand…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/21/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-8/",
+      "publishedAt": "2026-12-21T07:01:51.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Apache ออกแพตช์แก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post Apache ออกแพตช์แก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/21/apache-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-39/",
+      "publishedAt": "2026-12-21T06:57:40.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "publishedAt": "2026-12-21T03:53:54.000Z",
+      "category": "pqc"
+    },
     {
       "title": "เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน",
       "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน first appeared on Thailand Computer Emergency…",
@@ -58,14 +298,6 @@
       "category": "thailand"
     },
     {
-      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-      "publishedAt": "2026-12-19T12:58:06.000Z",
-      "category": "kill-chain"
-    },
-    {
       "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Node.js 26 เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องเข้าสู่ระบบ",
       "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Node.js 26 เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer Emergency…",
       "source": "ThaiCERT/ETDA",
@@ -87,238 +319,6 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "publishedAt": "2026-12-19T06:49:06.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! VMware ออกแพตช์แก้ไขช่องโหว่ เสี่ยงถูกโจมตีจากเครื่องเสมือนไปยังเครื่องแม่ข่าย และสั่งประมวลผลคำสั่งที่เป็นอันตราย",
-      "summary": "ดูก่อน ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเต […] The post แจ้งเตือน! VMware ออกแพตช์แก้ไขช่องโหว่ เสี่ยงถูกโจมตีจากเครื่องเสมือนไปยังเครื่องแม่ข่าย และสั่งประมวลผลคำสั่งที่เป็นอันตราย first appeared on…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-vmware-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84/",
-      "publishedAt": "2026-12-19T06:18:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน! พบการโจมตีช่องโหว่ใน Acronis Backup plugin for cPanel & WHM เสี่ยงถูกยกระดับสิทธิ์และเข้าควบคุมระบบ ผู้ดูแลระบบควรเร่งอัปเดตทันที",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการโจมตีช่องโหว่ใน Acronis Backup plugin for cPanel & WHM เสี่ยงถูกยกระดับสิทธิ์และเข้าควบคุมระบบ ผู้ดูแลระบบควรเร่งอัปเดตทันที first…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/19/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-11/",
-      "publishedAt": "2026-12-19T01:18:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "publishedAt": "2026-12-18T22:41:27.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "publishedAt": "2026-12-18T20:11:56.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "publishedAt": "2026-12-18T19:54:51.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "publishedAt": "2026-12-18T18:38:26.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "publishedAt": "2026-12-18T17:45:31.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "publishedAt": "2026-12-18T17:44:35.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "publishedAt": "2026-12-18T15:00:10.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "แจ้งเตือนช่องโหว่ระดับ Critical ใน SonicWall SMA 1000 เสี่ยงถูกหลบเลี่ยงการยืนยันตัวตนและเข้าควบคุมระบบ",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือนช่องโหว่ระดับ Critical ใน SonicWall SMA 1000 เสี่ยงถูกหลบเลี่ยงการยืนยันตัวตนและเข้าควบคุมระบบ first appeared on Thailand Computer Emergency…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/18/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-7/",
-      "publishedAt": "2026-12-18T14:44:25.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-      "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "publishedAt": "2026-12-18T14:36:17.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "publishedAt": "2026-12-18T14:31:09.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-      "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "publishedAt": "2026-12-18T12:20:42.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "publishedAt": "2026-12-18T12:02:23.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "publishedAt": "2026-12-18T11:41:57.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "publishedAt": "2026-12-18T11:37:38.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "ด่วน! พบช่องโหว่ร้ายแรงใน Drupal ถูกใช้โจมตี เสี่ยงข้อมูลเว็บไซต์รั่วไหลโดยไม่ต้องเข้าสู่ระบบ",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post ด่วน! พบช่องโหว่ร้ายแรงใน Drupal ถูกใช้โจมตี เสี่ยงข้อมูลเว็บไซต์รั่วไหลโดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/18/%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87-2/",
-      "publishedAt": "2026-12-18T11:25:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "publishedAt": "2026-12-18T11:24:48.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-      "publishedAt": "2026-12-18T11:04:15.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "พบการโจมตีผ่านช่องโหว่ใน SAP NetWeaver เสี่ยงถูกข้ามการยืนยันตัวตนและสวมรอยบัญชีผู้ดูแลระบบ",
-      "summary": "693/69 (IT) ประจำวันศุกร์ที่ 18 ธันวาคม 2569 นักวิจัยด้ […] The post พบการโจมตีผ่านช่องโหว่ใน SAP NetWeaver เสี่ยงถูกข้ามการยืนยันตัวตนและสวมรอยบัญชีผู้ดูแลระบบ first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/18/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88%e0%b8%b2%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-2/",
-      "publishedAt": "2026-12-18T10:27:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "BSI แจ้งเตือนผู้ใช้งาน Android ผ่าน Pop-up บนอุปกรณ์ที่ติดมัลแวร์ Keenadu พร้อมแนะนำให้อัปเดต Firmware",
-      "summary": "692/69 (IT) ประจำวันศุกร์ที่ 18 ธันวาคม 2569 Federal Of […] The post BSI แจ้งเตือนผู้ใช้งาน Android ผ่าน Pop-up บนอุปกรณ์ที่ติดมัลแวร์ Keenadu พร้อมแนะนำให้อัปเดต Firmware first appeared on Thailand Computer Emergency…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/18/bsi-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%87%e0%b8%b2%e0%b8%99-android-%e0%b8%9c%e0%b9%88/",
-      "publishedAt": "2026-12-18T10:26:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "publishedAt": "2026-12-18T10:20:40.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "publishedAt": "2026-12-18T09:16:32.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "publishedAt": "2026-12-18T09:12:30.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "publishedAt": "2026-12-18T08:56:08.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "publishedAt": "2026-12-18T08:13:51.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "publishedAt": "2026-12-18T06:00:54.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "publishedAt": "2026-12-18T05:21:43.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "publishedAt": "2026-12-18T05:21:26.000Z",
       "category": "kill-chain"
     }
   ]
