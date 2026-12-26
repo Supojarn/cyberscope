@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-25T02:56:06.589Z",
+  "generatedAt": "2026-12-26T02:49:43.763Z",
   "items": [
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "publishedAt": "2026-12-25T18:28:52.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "publishedAt": "2026-12-25T17:19:21.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "publishedAt": "2026-12-25T15:21:32.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research,…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "publishedAt": "2026-12-25T12:33:46.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "publishedAt": "2026-12-25T10:01:01.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Microsoft เตือนช่องโหว่ใน Windows SMB เสี่ยงถูกเข้าถึงและแก้ไขไฟล์โดยไม่ได้รับอนุญาต",
+      "summary": "708/69 (IT) ประจำวันศุกร์ที่ 25 ธันวาคม 2569 Microsoft […] The post Microsoft เตือนช่องโหว่ใน Windows SMB เสี่ยงถูกเข้าถึงและแก้ไขไฟล์โดยไม่ได้รับอนุญาต first appeared on Thailand Computer Emergency Response Team…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/25/microsoft-%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-windows-smb-%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b9%88/",
+      "publishedAt": "2026-12-25T07:02:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "CISA แจ้งเตือนพบการโจมตี 4 ช่องโหว่ใน Quantum CatDV Server และ Movable Type เสี่ยงถูกเข้าควบคุมระบบและเข้าถึงข้อมูลสำคัญ",
+      "summary": "707/69 (IT) ประจำวันศุกร์ที่ 25 ธันวาคม 2569 สำนักงานคว […] The post CISA แจ้งเตือนพบการโจมตี 4 ช่องโหว่ใน Quantum CatDV Server และ Movable Type เสี่ยงถูกเข้าควบคุมระบบและเข้าถึงข้อมูลสำคัญ first appeared on Thailand…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/25/cisa-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5-4-%e0%b8%8a%e0%b9%88/",
+      "publishedAt": "2026-12-25T07:01:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "พบการโจมตีด้วย AI Agent ที่ปลอมตัวเป็นพันเอกกองทัพอากาศ เพื่อลงทะเบียนตนเองเข้าสู่ระบบของกระทรวงกลาโหมของสหรัฐฯ",
+      "summary": "706/69 (IT) ประจำวันศุกร์ที่ 25 ธันวาคม 2569 นักวิจัยด้ […] The post พบการโจมตีด้วย AI Agent ที่ปลอมตัวเป็นพันเอกกองทัพอากาศ เพื่อลงทะเบียนตนเองเข้าสู่ระบบของกระทรวงกลาโหมของสหรัฐฯ first appeared on Thailand Computer…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/25/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%94%e0%b9%89%e0%b8%a7%e0%b8%a2-ai-agent-%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%9b%e0%b8%a5%e0%b8%ad%e0%b8%a1/",
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "publishedAt": "2026-12-25T05:46:28.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน MongoDB Ops Manager เสี่ยงถูกเปลี่ยนรหัสผ่านและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องเข้าสู่ระบบ",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน MongoDB Ops Manager เสี่ยงถูกเปลี่ยนรหัสผ่านและเข้าควบคุมบัญชีผู้ดูแลระบบโดยไม่ต้องเข้าสู่ระบบ first appeared on…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-19/",
+      "publishedAt": "2026-12-25T04:41:58.000Z",
+      "category": "thailand"
+    },
     {
       "title": "แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์",
       "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์ first appeared…",
@@ -162,14 +242,6 @@
       "category": "kill-chain"
     },
     {
-      "title": "เตือนภัยด่วน! กลุ่มแฮกเกอร์ Storm-3429 ใช้เครื่องมือ AI “ARTEX” ขโมยข้อมูลรับรองที่เชื่อมต่อกับ Ivanti ITSM เร่งเปลี่ยน Credentials ทันที",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post เตือนภัยด่วน! กลุ่มแฮกเกอร์ Storm-3429 ใช้เครื่องมือ AI “ARTEX” ขโมยข้อมูลรับรองที่เชื่อมต่อกับ Ivanti ITSM เร่งเปลี่ยน Credentials ทันที first…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/24/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%94%e0%b9%88%e0%b8%a7%e0%b8%99-%e0%b8%81%e0%b8%a5%e0%b8%b8%e0%b9%88%e0%b8%a1%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81/",
-      "publishedAt": "2026-12-24T03:40:04.000Z",
-      "category": "thailand"
-    },
-    {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
       "source": "Dark Reading",
@@ -248,78 +320,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "publishedAt": "2026-12-23T15:00:10.000Z",
       "category": "ai-security"
-    },
-    {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "publishedAt": "2026-12-23T13:54:39.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "publishedAt": "2026-12-23T12:16:48.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "publishedAt": "2026-12-23T12:09:21.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "publishedAt": "2026-12-23T11:49:58.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "publishedAt": "2026-12-23T11:41:17.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "publishedAt": "2026-12-23T10:40:05.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "publishedAt": "2026-12-23T10:00:46.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "publishedAt": "2026-12-23T09:34:17.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! Apple แก้ไขช่องโหว่ Zero-Day ใน iPhone และ iPad หลังพบรายงานการโจมตีแบบกำหนดเป้าหมาย แนะนำผู้ใช้งานเร่งอัปเดตทันที",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! Apple แก้ไขช่องโหว่ Zero-Day ใน iPhone และ iPad หลังพบรายงานการโจมตีแบบกำหนดเป้าหมาย แนะนำผู้ใช้งานเร่งอัปเดตทันที first appeared on…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/23/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-apple-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7/",
-      "publishedAt": "2026-12-23T09:30:20.000Z",
-      "category": "thailand"
     }
   ]
 }
