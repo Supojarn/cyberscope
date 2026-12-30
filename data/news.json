@@ -1,6 +1,190 @@
 {
-  "generatedAt": "2026-12-29T04:35:37.614Z",
+  "generatedAt": "2026-12-30T03:20:47.615Z",
   "items": [
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far…",
+      "source": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "publishedAt": "2026-12-29T23:17:21.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "publishedAt": "2026-12-29T20:36:45.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "publishedAt": "2026-12-29T19:17:32.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "publishedAt": "2026-12-29T16:11:48.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "publishedAt": "2026-12-29T15:00:16.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "publishedAt": "2026-12-29T14:30:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "publishedAt": "2026-12-29T13:02:30.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "publishedAt": "2026-12-29T13:00:19.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "publishedAt": "2026-12-29T12:31:15.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "publishedAt": "2026-12-29T12:28:42.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "publishedAt": "2026-12-29T12:15:11.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "publishedAt": "2026-12-29T12:03:05.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "publishedAt": "2026-12-29T10:50:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "publishedAt": "2026-12-29T10:25:43.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "publishedAt": "2026-12-29T09:16:32.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "publishedAt": "2026-12-29T08:42:00.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "publishedAt": "2026-12-29T08:22:46.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "publishedAt": "2026-12-29T08:14:58.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score:…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "publishedAt": "2026-12-29T07:50:25.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Apache แก้ไขช่องโหว่ร้ายแรงใน ActiveMQ Classic เสี่ยงถูกโจมตีโดยไม่ต้องผ่านการยืนยันตัวตน",
+      "summary": "714/69 (IT) ประจำวันอังคารที่ 29 ธันวาคม 2569 Apache เผ […] The post Apache แก้ไขช่องโหว่ร้ายแรงใน ActiveMQ Classic เสี่ยงถูกโจมตีโดยไม่ต้องผ่านการยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/29/apache-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87%e0%b9%83/",
+      "publishedAt": "2026-12-29T07:02:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "ภาคการเงินเผชิญภัยคุกคามทางไซเบอร์เพิ่มขึ้น ท่ามกลางการใช้ AI เพิ่มขีดความสามารถในการโจมตีสถาบันการเงิน",
+      "summary": "713/69 (IT) ประจำวันอังคารที่ 29 ธันวาคม 2569 มีรายงานเ […] The post ภาคการเงินเผชิญภัยคุกคามทางไซเบอร์เพิ่มขึ้น ท่ามกลางการใช้ AI เพิ่มขีดความสามารถในการโจมตีสถาบันการเงิน first appeared on Thailand Computer Emergency…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/29/%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%87%e0%b8%b4%e0%b8%99%e0%b9%80%e0%b8%9c%e0%b8%8a%e0%b8%b4%e0%b8%8d%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%84%e0%b8%b8%e0%b8%81%e0%b8%84/",
+      "publishedAt": "2026-12-29T07:01:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "แจ้งเตือน! พบช่องโหว่ใน Vim เสี่ยงถูกเรียกใช้ชุดคำสั่งบนระบบเพียงเปิดไฟล์ข้อความที่เป็นอันตราย",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ใน Vim เสี่ยงถูกเรียกใช้ชุดคำสั่งบนระบบเพียงเปิดไฟล์ข้อความที่เป็นอันตราย first appeared on Thailand Computer Emergency Response…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-vim/",
+      "publishedAt": "2026-12-29T06:46:47.000Z",
+      "category": "thailand"
+    },
     {
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day…",
@@ -74,7 +258,7 @@
       "category": "kill-chain"
     },
     {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the…",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
@@ -83,7 +267,7 @@
     },
     {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal…",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The…",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "publishedAt": "2026-12-28T16:27:40.000Z",
@@ -122,14 +306,6 @@
       "category": "ai-security"
     },
     {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "publishedAt": "2026-12-28T13:28:56.000Z",
-      "category": "pqc"
-    },
-    {
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on…",
       "source": "SecurityWeek",
@@ -143,182 +319,6 @@
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
       "publishedAt": "2026-12-28T09:04:53.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-      "publishedAt": "2026-12-28T07:50:08.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "publishedAt": "2026-12-28T07:27:09.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Google พบ Backdoor ใน Anacron บน Linux เสี่ยงถูกยกระดับสิทธิ์เป็น Root",
-      "summary": "711/69 (IT) ประจำวันจันทร์ที่ 28 ธันวาคม 2569 นักวิจัยด […] The post Google พบ Backdoor ใน Anacron บน Linux เสี่ยงถูกยกระดับสิทธิ์เป็น Root first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/28/google-%e0%b8%9e%e0%b8%9a-backdoor-%e0%b9%83%e0%b8%99-anacron-%e0%b8%9a%e0%b8%99-linux-%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b9%88%e0%b8%a2%e0%b8%87%e0%b8%96%e0%b8%b9%e0%b8%81%e0%b8%a2%e0%b8%81%e0%b8%a3/",
-      "publishedAt": "2026-12-28T07:12:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน! พบช่องโหว่ Pre-Authentication RCE ใน Adminer และ Docker Image เสี่ยงถูกเรียกใช้ชุดคำสั่งโดยไม่ต้องยืนยันตัวตน",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ Pre-Authentication RCE ใน Adminer และ Docker Image เสี่ยงถูกเรียกใช้ชุดคำสั่งโดยไม่ต้องยืนยันตัวตน first appeared on Thailand…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/28/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-pre-authentication-rce/",
-      "publishedAt": "2026-12-28T06:27:05.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "publishedAt": "2026-12-28T05:46:55.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "publishedAt": "2026-12-28T05:41:08.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "publishedAt": "2026-12-28T04:34:56.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "publishedAt": "2026-12-28T03:49:24.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "publishedAt": "2026-12-27T16:40:59.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "publishedAt": "2026-12-27T15:37:46.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! พบการสแกนเว็บไซต์ WordPress กว่า 351,000 แห่ง มุ่งโจมตีช่องโหว่ปลั๊กอินเพื่อติดตั้ง Web Shell และเข้าควบคุมเว็บไซต์",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบการสแกนเว็บไซต์ WordPress กว่า 351,000 แห่ง มุ่งโจมตีช่องโหว่ปลั๊กอินเพื่อติดตั้ง Web Shell และเข้าควบคุมเว็บไซต์ first appeared on…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/27/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%aa%e0%b9%81%e0%b8%81%e0%b8%99%e0%b9%80%e0%b8%a7%e0%b9%87%e0%b8%9a/",
-      "publishedAt": "2026-12-27T08:10:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน พบช่องโหว่ในโปรโตคอล SMB บน Windows 11, Windows Server และซอฟต์แวร์ Samba เสี่ยงถูกปลอมแปลงข้อมูลและเข้าถึงไฟล์โดยไม่ได้รับอนุญาต แนะนำให้อัปเดต…",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบช่องโหว่ในโปรโตคอล SMB บน Windows 11, Windows Server และซอฟต์แวร์ Samba เสี่ยงถูกปลอมแปลงข้อมูลและเข้าถึงไฟล์โดยไม่ได้รับอนุญาต…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/27/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99%e0%b9%82/",
-      "publishedAt": "2026-12-27T01:49:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "publishedAt": "2026-12-26T16:49:38.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "publishedAt": "2026-12-26T15:32:34.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "ThaiCERT แจ้งเตือนภาคธุรกิจโรงแรม ให้ยกระดับมาตรการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post ThaiCERT แจ้งเตือนภาคธุรกิจโรงแรม ให้ยกระดับมาตรการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ first appeared on Thailand Computer Emergency Response Team…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/26/thaicert-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%82%e0%b8%a3%e0%b8%87/",
-      "publishedAt": "2026-12-26T15:04:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident,…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "publishedAt": "2026-12-26T08:47:44.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "publishedAt": "2026-12-26T06:46:11.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Grafana เสี่ยงถูกสั่งประมวลผลคำสั่งที่เป็นอันตราย",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Grafana เสี่ยงถูกสั่งประมวลผลคำสั่งที่เป็นอันตราย first appeared on Thailand Computer Emergency Response Team…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/26/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-20/",
-      "publishedAt": "2026-12-26T03:05:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน พบการโจมตีช่องโหว่ Zero-Day 2 รายการใน Quantum CatDV Server เสี่ยงถูกสร้างบัญชีผู้ดูแลระบบและสั่งประมวลผลคำสั่งบนเครื่องแม่ข่ายโดยไม่ได้รับอนุญาต",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน พบการโจมตีช่องโหว่ Zero-Day 2 รายการใน Quantum CatDV Server…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/26/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-12/",
-      "publishedAt": "2026-12-26T01:05:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "publishedAt": "2026-12-25T18:28:52.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "publishedAt": "2026-12-25T17:19:21.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "publishedAt": "2026-12-25T15:21:32.000Z",
       "category": "kill-chain"
     }
   ]
