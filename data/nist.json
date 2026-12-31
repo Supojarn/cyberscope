@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-30T03:20:49.606Z",
+  "generatedAt": "2026-12-31T03:30:18.664Z",
   "items": [
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "summary": "As noted in our recent Joint Statement, the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography.…",
+      "source": "NIST News",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
     {
       "title": "NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026",
       "summary": "Over the past year, NIST has continued to engage with our international stakeholders to strengthen the implementation of NIST cybersecurity and privacy resources and frameworks to help them improve cybersecurity risk…",
@@ -98,13 +105,6 @@
       "source": "NIST News",
       "url": "https://www.nist.gov/news-events/news/2026/09/nist-developed-quantum-sensors-improve-nuclear-monitoring",
       "publishedAt": "2026-09-10T12:00:00.000Z"
-    },
-    {
-      "title": "Back to the Future: Why Agentic AI Needs a Strong Identity Foundation",
-      "summary": "As AI matures, enterprises and customers are rapidly deploying agents seeking to unlock the next level of automation and productivity. Agentic AI shows potential to handle a multitude of use cases, from buying personal…",
-      "source": "NIST Cybersecurity Insights",
-      "url": "https://www.nist.gov/blogs/cybersecurity-insights/back-future-why-agentic-ai-needs-strong-identity-foundation",
-      "publishedAt": "2026-08-27T12:00:00.000Z"
     }
   ]
 }

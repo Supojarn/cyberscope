@@ -1,6 +1,166 @@
 {
-  "generatedAt": "2026-12-30T03:20:47.615Z",
+  "generatedAt": "2026-12-31T03:30:17.068Z",
   "items": [
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "publishedAt": "2026-12-31T02:17:50.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "publishedAt": "2026-12-31T01:14:13.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote…",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "publishedAt": "2026-12-30T22:47:28.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "publishedAt": "2026-12-30T17:34:33.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "publishedAt": "2026-12-30T16:31:42.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "publishedAt": "2026-12-30T15:26:18.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "publishedAt": "2026-12-30T15:18:58.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "publishedAt": "2026-12-30T15:07:26.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "publishedAt": "2026-12-30T13:58:29.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Citrix XenMobile Server ถูกใช้โจมตีจริง และพบเหตุข้อมูลลูกค้ารั่วไหลจากบริการ Cloud…",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Citrix XenMobile Server ถูกใช้โจมตีจริง และพบเหตุข้อมูลลูกค้ารั่วไหลจากบริการ Cloud…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/30/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-21/",
+      "publishedAt": "2026-12-30T13:54:03.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "ในช่วงวันหยุดยาวและเทศกาลปีใหม่ หลายหน่วยงานอาจมีบุคลากรปฏิบัติหน้าที่ดูแลระบบเทคโนโลยีสารสนเทศน้อยกว่าปกติ…",
+      "summary": "ThaiCERT ชวนร่วมมือ เตรียมความพร้อมก่อนหยุดยาวเพื่อให้ก […] The post ในช่วงวันหยุดยาวและเทศกาลปีใหม่ หลายหน่วยงานอาจมีบุคลากรปฏิบัติหน้าที่ดูแลระบบเทคโนโลยีสารสนเทศน้อยกว่าปกติ…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/30/%e0%b9%83%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b8%a7%e0%b8%b1%e0%b8%99%e0%b8%ab%e0%b8%a2%e0%b8%b8%e0%b8%94%e0%b8%a2%e0%b8%b2%e0%b8%a7%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b9%80%e0%b8%97%e0%b8%a8/",
+      "publishedAt": "2026-12-30T09:48:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "publishedAt": "2026-12-30T09:06:43.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "publishedAt": "2026-12-30T08:22:42.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "publishedAt": "2026-12-30T07:57:59.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "publishedAt": "2026-12-30T07:23:20.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "PaperCut แก้ไขช่องโหว่ 7 รายการ หลังพบการโจมตีเซิร์ฟเวอร์ที่เปิดให้เข้าถึงจากอินเทอร์เน็ต",
+      "summary": "717/69 (IT) ประจำวันพุธที่ 30 ธันวาคม 2569 PaperCut เผย […] The post PaperCut แก้ไขช่องโหว่ 7 รายการ หลังพบการโจมตีเซิร์ฟเวอร์ที่เปิดให้เข้าถึงจากอินเทอร์เน็ต first appeared on Thailand Computer Emergency Response Team…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/30/papercut-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-7-%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b8%b2%e0%b8%a3-%e0%b8%ab/",
+      "publishedAt": "2026-12-30T07:02:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Citrix ยืนยันเหตุข้อมูลรั่วไหลจากบริการ Endpoint Management Cloud พร้อมแนะนำลูกค้าเร่งเปลี่ยนรหัสผ่านและ API Key",
+      "summary": "716/69 (IT) ประจำวันพุธที่ 30 ธันวาคม 2569 บริษัท Citri […] The post Citrix ยืนยันเหตุข้อมูลรั่วไหลจากบริการ Endpoint Management Cloud พร้อมแนะนำลูกค้าเร่งเปลี่ยนรหัสผ่านและ API Key first appeared on Thailand Computer…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/30/citrix-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b8%b1%e0%b9%88%e0%b8%a7%e0%b9%84/",
+      "publishedAt": "2026-12-30T07:01:00.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "Apache แก้ไขช่องโหว่ใน ActiveMQ Classic เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องยืนยันตัวตน",
+      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post Apache แก้ไขช่องโหว่ใน ActiveMQ Classic เสี่ยงถูกสั่งประมวลผลคำสั่งโดยไม่ต้องยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team…",
+      "source": "ThaiCERT/ETDA",
+      "url": "https://www.thaicert.or.th/2026/12/30/apache-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-activemq-classic-%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b9%88/",
+      "publishedAt": "2026-12-30T06:21:20.000Z",
+      "category": "thailand"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "publishedAt": "2026-12-30T05:18:45.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "publishedAt": "2026-12-30T02:38:42.000Z",
+      "category": "kill-chain"
+    },
     {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
       "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far…",
@@ -122,38 +282,6 @@
       "category": "kill-chain"
     },
     {
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their…",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "publishedAt": "2026-12-29T09:16:32.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "publishedAt": "2026-12-29T08:42:00.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "publishedAt": "2026-12-29T08:22:46.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "publishedAt": "2026-12-29T08:14:58.000Z",
-      "category": "kill-chain"
-    },
-    {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score:…",
       "source": "The Hacker News",
@@ -191,134 +319,6 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
       "publishedAt": "2026-12-29T04:18:04.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "publishedAt": "2026-12-29T04:07:44.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers,…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "publishedAt": "2026-12-29T03:48:40.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "publishedAt": "2026-12-29T03:18:00.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "publishedAt": "2026-12-29T03:17:05.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "publishedAt": "2026-12-29T03:01:25.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "publishedAt": "2026-12-28T22:51:08.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "publishedAt": "2026-12-28T21:37:41.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "publishedAt": "2026-12-28T19:59:35.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "publishedAt": "2026-12-28T17:00:39.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "publishedAt": "2026-12-28T16:27:40.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "publishedAt": "2026-12-28T16:09:24.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "publishedAt": "2026-12-28T16:04:50.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "publishedAt": "2026-12-28T15:47:05.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "publishedAt": "2026-12-28T15:45:22.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "publishedAt": "2026-12-28T12:15:22.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "publishedAt": "2026-12-28T09:04:53.000Z",
       "category": "kill-chain"
     }
   ]
