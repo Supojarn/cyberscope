@@ -1,6 +1,134 @@
 {
-  "generatedAt": "2026-12-31T03:30:17.068Z",
+  "generatedAt": "2027-01-01T03:38:01.585Z",
   "items": [
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "publishedAt": "2027-01-01T02:03:26.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "publishedAt": "2026-12-31T20:56:54.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "publishedAt": "2026-12-31T16:14:11.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "publishedAt": "2026-12-31T15:49:47.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "publishedAt": "2026-12-31T15:17:26.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "publishedAt": "2026-12-31T14:45:30.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "summary": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "publishedAt": "2026-12-31T14:30:54.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "publishedAt": "2026-12-31T11:54:01.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "publishedAt": "2026-12-31T10:47:21.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "publishedAt": "2026-12-31T10:30:44.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "publishedAt": "2026-12-31T08:51:31.000Z",
+      "category": "ai-security"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "publishedAt": "2026-12-31T08:48:35.000Z",
+      "category": "kill-chain"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "publishedAt": "2026-12-31T08:34:19.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "publishedAt": "2026-12-31T08:33:19.000Z",
+      "category": "pqc"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "publishedAt": "2026-12-31T08:15:23.000Z",
+      "category": "kill-chain"
+    },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key…",
@@ -191,134 +319,6 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "publishedAt": "2026-12-29T16:11:48.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "publishedAt": "2026-12-29T15:00:16.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
-      "publishedAt": "2026-12-29T14:30:00.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
-      "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-      "publishedAt": "2026-12-29T13:02:30.000Z",
-      "category": "pqc"
-    },
-    {
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on…",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "publishedAt": "2026-12-29T13:00:19.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "publishedAt": "2026-12-29T12:31:15.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "publishedAt": "2026-12-29T12:28:42.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "publishedAt": "2026-12-29T12:15:11.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "publishedAt": "2026-12-29T12:03:05.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "publishedAt": "2026-12-29T10:50:00.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "publishedAt": "2026-12-29T10:25:43.000Z",
-      "category": "kill-chain"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score:…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "publishedAt": "2026-12-29T07:50:25.000Z",
-      "category": "ai-security"
-    },
-    {
-      "title": "Apache แก้ไขช่องโหว่ร้ายแรงใน ActiveMQ Classic เสี่ยงถูกโจมตีโดยไม่ต้องผ่านการยืนยันตัวตน",
-      "summary": "714/69 (IT) ประจำวันอังคารที่ 29 ธันวาคม 2569 Apache เผ […] The post Apache แก้ไขช่องโหว่ร้ายแรงใน ActiveMQ Classic เสี่ยงถูกโจมตีโดยไม่ต้องผ่านการยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/29/apache-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87%e0%b9%83/",
-      "publishedAt": "2026-12-29T07:02:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "ภาคการเงินเผชิญภัยคุกคามทางไซเบอร์เพิ่มขึ้น ท่ามกลางการใช้ AI เพิ่มขีดความสามารถในการโจมตีสถาบันการเงิน",
-      "summary": "713/69 (IT) ประจำวันอังคารที่ 29 ธันวาคม 2569 มีรายงานเ […] The post ภาคการเงินเผชิญภัยคุกคามทางไซเบอร์เพิ่มขึ้น ท่ามกลางการใช้ AI เพิ่มขีดความสามารถในการโจมตีสถาบันการเงิน first appeared on Thailand Computer Emergency…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/29/%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%87%e0%b8%b4%e0%b8%99%e0%b9%80%e0%b8%9c%e0%b8%8a%e0%b8%b4%e0%b8%8d%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%84%e0%b8%b8%e0%b8%81%e0%b8%84/",
-      "publishedAt": "2026-12-29T07:01:00.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "แจ้งเตือน! พบช่องโหว่ใน Vim เสี่ยงถูกเรียกใช้ชุดคำสั่งบนระบบเพียงเปิดไฟล์ข้อความที่เป็นอันตราย",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […] The post แจ้งเตือน! พบช่องโหว่ใน Vim เสี่ยงถูกเรียกใช้ชุดคำสั่งบนระบบเพียงเปิดไฟล์ข้อความที่เป็นอันตราย first appeared on Thailand Computer Emergency Response…",
-      "source": "ThaiCERT/ETDA",
-      "url": "https://www.thaicert.or.th/2026/12/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-vim/",
-      "publishedAt": "2026-12-29T06:46:47.000Z",
-      "category": "thailand"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "publishedAt": "2026-12-29T04:18:04.000Z",
       "category": "kill-chain"
     }
   ]
